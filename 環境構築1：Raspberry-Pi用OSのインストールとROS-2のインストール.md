@@ -1,4 +1,4 @@
-# 1．Raspberry Pi用OSのインストールとROS 2のインストール
+# Raspberry Pi用OSのインストールとROS 2のインストール
 - AまたはBのどちらかを実施する
 
 ## A：Ubuntu22.04LTSを使用する場合
