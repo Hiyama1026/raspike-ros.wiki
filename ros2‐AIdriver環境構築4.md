@@ -49,7 +49,7 @@
     tigervncserver -kill :2; tigervncserver -geometry 800x600 -localhost no :2
     ```
 
-- RealVNCでホストからRaspberry Pi Piに接続
+- RealVNCでホストからRaspberry Piに接続
     - 注意：上記コマンドの場合はディスプレイ番号が2
 
 - スクリーンセーバの無効化 (推奨)
@@ -207,7 +207,7 @@
     vncserver -localhost no -geometry 800x600
     ```
 
-- RealVNCでホストからRaspberry Pi Piに接続
+- RealVNCでホストからRaspberry Piに接続
 
 - スクリーンセーバの無効化 (推奨)
     - VNCでRaspberry PiのGUI(xfce4)を表示する
