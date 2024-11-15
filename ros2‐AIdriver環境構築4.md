@@ -44,7 +44,7 @@
     - アカウントは作成する必要はない
 
 - ホストPCからRaspberry PiにSSH接続
-    - 下記を実行
+- 下記を実行してVNCサーバを立ち上げる
     ```bash
     tigervncserver -kill :2; tigervncserver -geometry 800x600 -localhost no :2
     ```
