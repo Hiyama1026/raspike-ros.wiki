@@ -1,4 +1,4 @@
-# Raspberry Pi側の環境構築 (環境構築4)
+# Raspberry Pi側の環境構築
 - ホストがPCと言及が無い限り，Raspberry Pi上で作業する
 ## リモート接続環境を構築
 - ssh環境を構築
