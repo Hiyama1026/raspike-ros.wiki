@@ -36,7 +36,7 @@
         chmod +x xstartup
         ```
 
-- Ubuntuのsettingsを起動し，Sharing->Remote Desktopを開く (GUI)
+- Ubuntuのsettingsを起動し，Sharing->Remote Desktopを開く (HDMI等でRaspberry Piのディスプレイを表示する)
     - Remote Desktop 、Enable Legacy VNC Protocol 、Remote ControlをすべてON
 
 - ホストPC上でRealVNCをダウンロード
