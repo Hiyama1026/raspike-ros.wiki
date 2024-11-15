@@ -6,6 +6,7 @@
 - ホストPCでWSLを起動し，Raspberry Piにssh接続 (**CUI**)
 - 下記コマンドを実行してVNCサーバを立ち上げる
     ```
+    tigervncserver -kill :2; tigervncserver -geometry 1000x800 -localhost no :2
     ```
 - Raspberry PiとDualshock4(コントローラ)を接続
     - ``$ bluetoothctl``を実行
