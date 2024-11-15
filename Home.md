@@ -3,5 +3,5 @@
 - RasPike-ROSの環境構築方法をまとめたもの
 
 ## 目次
-- [通常の環境構築方法](https://github.com/Hiyama1026/raspike-ros/wiki/RasPike%E2%80%90ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
+- [通常の環境構築方法](https://github.com/Hiyama1026/raspike-ros/wiki/RasPike%E2%80%90ROS)
 - [ros2-AIdriverの環境構築方法](https://github.com/Hiyama1026/raspike-ros/wiki/ros2%E2%80%90AIdriver)
