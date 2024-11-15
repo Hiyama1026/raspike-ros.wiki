@@ -46,7 +46,7 @@
 - ホストPCからRaspberry PiにSSH接続
     - 下記を実行
     ```bash
-    vncserver -localhost no -geometry 800x600
+    tigervncserver -kill :2; tigervncserver -geometry 800x600 -localhost no :2
     ```
 
 - RealVNCでホストからRaspberry Pi Piに接続
