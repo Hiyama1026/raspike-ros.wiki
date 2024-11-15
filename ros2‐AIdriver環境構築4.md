@@ -146,8 +146,8 @@
     ```
 - ファイルコピー
     - 以下のファイルを``~/ros2_ws/src``にコピー
-        - raspike_uros_msg
-        - ros2_ai_driver
+        - raspike_uros_msg (raspike-ros/raspike_uros_msg)
+        - ros2_ai_driver (raspike-ros/ros2-AIdriver/ros2_ai_driver)
     - 以下のファイルを``~/ros2_ws``にコピー
         - use_model
 
