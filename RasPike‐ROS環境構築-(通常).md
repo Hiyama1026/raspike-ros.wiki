@@ -1,4 +1,4 @@
-# RasPike-ROS環境構築方法
+# RasPike-ROS環境構築方法 (通常)
 ## 目次
 1. [Raspberry Pi用OSのインストールとROS 2のインストール](https://github.com/Hiyama1026/raspike-ros/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%891)
 1. [Raspberry Pi上でmicro-ROSエージェントをビルド・実行](https://github.com/Hiyama1026/raspike-ros/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%892)
