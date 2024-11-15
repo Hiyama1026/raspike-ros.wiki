@@ -50,6 +50,7 @@
     ```
 
 - RealVNCでホストからRaspberry Pi Piに接続
+    - 注意：上記コマンドの場合はディスプレイ番号が2
 
 - スクリーンセーバの無効化 (推奨)
     - VNCでRaspberry PiのGUI(xfce4)を表示する
