@@ -65,6 +65,9 @@
     img_h = 80
     ```
 
+- ファイルコピー
+    - 下記ファイルを``~/AI_Driver``にコピー
+        - [raspike-ros/ros2-AIdriver/exe_trainning.sh](https://github.com/Hiyama1026/raspike-ros/blob/master/ros2-AIdriver/exe_trainning.sh)
 
 - .bashrcに追加(推奨)
     ```bash
