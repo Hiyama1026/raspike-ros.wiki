@@ -9,3 +9,8 @@
     - [ホストPC側の環境構築](https://github.com/Hiyama1026/raspike-ros/wiki/ros2%E2%80%90AIdriver%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%895)
 - 使用方法
     - [ros2-AIdriver 使用方法](https://github.com/Hiyama1026/raspike-ros/wiki/ros2%E2%80%90AIdriver%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+
+## ros2-AIdriverについて
+- 本プログラムは下記AIdriverを参考に作成したものである
+    - [https://github.com/mituhiromatuura/AI_Driver](https://github.com/mituhiromatuura/AI_Driver)
+    - [http://ma2.la.coocan.jp/AI_Driver](http://ma2.la.coocan.jp/AI_Driver/)
