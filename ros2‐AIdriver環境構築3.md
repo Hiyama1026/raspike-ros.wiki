@@ -1,4 +1,4 @@
-# SPIKE側の環境構築 (環境構築3)
+# SPIKE側の環境構築
 
 1. SPIKE向けファームウェアを書き込む
     - [raspike-ros/bin](https://github.com/Hiyama1026/raspike-ros/tree/master/bin)のREADME.mdに従う
