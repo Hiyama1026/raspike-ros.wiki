@@ -11,7 +11,7 @@
     - [ros2-AIdriver 使用方法](https://github.com/Hiyama1026/raspike-ros/wiki/ros2%E2%80%90AIdriver%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
 ## ros2-AIdriverについて
-- 本プログラムは下記AIdriver及び自動運転ラジコンカーを元に作成したものである
+- 本プログラムは下記AIdriver及び自動運転ラジコンカーを元にROS化したものである
     - [https://github.com/mituhiromatuura/AI_Driver](https://github.com/mituhiromatuura/AI_Driver)
     - [http://ma2.la.coocan.jp/AI_Driver](http://ma2.la.coocan.jp/AI_Driver/)
         ```
