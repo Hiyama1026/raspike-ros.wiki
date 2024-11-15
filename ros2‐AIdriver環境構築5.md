@@ -1,7 +1,7 @@
 # ホストPC側の環境構築
 - WSLのUbuntu22.04をインストール
 - Nvidiaドライバのバージョン確認
-    ```
+    ```bash
     nvidia-smi
     ```
     - 452.39より古い場合は新しくする (CUDA 11.8を使用するため)
@@ -22,7 +22,7 @@
     - 下記ファイルをダウンロード (Nvidiaに登録が必要)
         - https://developer.nvidia.com/downloads/c118-cudnn-local-repo-ubuntu2204-8708410-1amd64deb
     - インストール
-        ```
+        ```bash
         sudo dpkg -i cudnn-local-repo-ubuntu2204-8.7.0.84_1.0-1_amd64.deb
         sudo cp /var/cudnn-local-repo-*/cudnn-local-*-keyring.gpg /usr/share/keyrings/
         sudo apt-get update
@@ -31,7 +31,7 @@
         sudo apt-get install libcudnn8-samples=8.7.0.84-1+cuda11.8
         ```
 - Pyhon環境の構築
-    ```
+    ```bash
     sudo apt install python3.10-venv
     python3 -m venv --system-site-packages  ~/venv/
     source ~/venv/bin/activate
@@ -41,7 +41,7 @@
     pip install matplotlib
     ```
 - ワークスペースの作成
-    ```
+    ```bash
     mkdir ~/AI_Driver
     cd ~/AI_Driver
     wget https://raw.githubusercontent.com/mituhiromatuura/AI_Driver/main/train.py
@@ -49,7 +49,7 @@
     sudo apt install zip unzip
     ```
 - train.pyを複製
-    ```
+    ```bash
     cd ~/AI_Driver
     cp train.py train_80x60.py
     ```
@@ -67,7 +67,7 @@
 
 
 - .bashrcに追加(推奨)
-    ```
+    ```bash
     source ~/venv/bin/activate
     cd ~/AI_Driver
     ```
