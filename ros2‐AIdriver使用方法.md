@@ -1,7 +1,7 @@
 # ros2‐AIdriver 使用方法
 
 ## 使用方法
-- Hubにmicro-ROSファームウェアを書き込む
+- Hubにmicro-ROSファームウェアを書き込む (未実施の場合のみ)
     - [raspike-ros/bin/README](https://github.com/Hiyama1026/raspike-ros/blob/master/bin/README.md)に従う
 - ホストPCでWSLを起動し，Raspberry Piにssh接続 (**CUI**)
 - 下記コマンドを実行してVNCサーバを立ち上げる
