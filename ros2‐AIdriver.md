@@ -14,3 +14,14 @@
 - 本プログラムは下記AIdriverを参考に作成したものである
     - [https://github.com/mituhiromatuura/AI_Driver](https://github.com/mituhiromatuura/AI_Driver)
     - [http://ma2.la.coocan.jp/AI_Driver](http://ma2.la.coocan.jp/AI_Driver/)
+    ```
+    自動運転ラジコンカー
+    AIドライバーあいちゃん
+    http://ma2.la.coocan.jp/AI_Driver/
+    
+    走行プログラム
+    aidriver.py
+    author mitsuhiro matsuura
+    version 1.01
+    date 2023.01.22
+    ```
