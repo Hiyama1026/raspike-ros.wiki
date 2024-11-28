@@ -40,6 +40,8 @@
 - Ubuntuのsettingsを起動し，Sharing->Remote Desktopを開く (HDMI等でRaspberry Piのディスプレイを表示して行う)
     - Remote Desktop 、Enable Legacy VNC Protocol 、Remote ControlをすべてON
 
+- HDMIを抜いてRaspberry Piをリブートする
+
 - ホストPC上でRealVNCをダウンロード
     - [https://www.realvnc.com/en/connect/download/combined/](https://www.realvnc.com/en/connect/download/combined/)
     - アカウントは作成する必要はない
@@ -50,10 +52,18 @@
     tigervncserver -kill :2; tigervncserver -geometry 800x600 -localhost no :2
     ```
 
+- ディスプレイのポート番号を確認する
+    - 下記はポート番号が5902である例
+    ```bash
+    $ tigervncserver -kill :2; tigervncserver -geometry 1000x800 -localhost no :2
+    Killing Xtigervnc process ID 3625... success!                               # 初回の場合はkillに失敗してよい
+    New Xtigervnc server 'HOST-NAME:2 (U-NAME)' on port 5902 for display :2.    # 5902がポート番号！！
+    Use xtigervncviewer -SecurityTypes VncAuth,TLSVnc -passwd /home/U-NAME/.vnc/passwd hailo1:2 to connect to the VNC server.
+    ```
+
 - ホストからRealVNCでRaspberry Piに接続
     - RealVNCの画面上部の検索欄に``<IPアドレス>::<port番号>``を入力
-    - 注意：上記コマンドの場合はディスプレイ番号が2
-        - 例) Raspberry PiのIPが192.168.11.100の場合：``192.168.11.100::2``を入力してEnter
+    - 例) Raspberry PiのIPが192.168.11.100，ポート番号が5902の場合：``192.168.11.100::5902``を入力してEnter
 
 - スクリーンセーバの無効化 (推奨)
     - ホストPCからVNCでRaspberry PiのGUI(xfce4)を表示する
@@ -111,7 +121,7 @@
 - PYTHONPATHにpython3.1系のパスを通す
     - .bashrcに下記を追加
         ```bash
-        export PYTHONPATH=$PYTHONPATH:/home/hlab/venv/lib/python3.10/site-packages
+        export PYTHONPATH=$PYTHONPATH:/home/U-NAME/venv/lib/python3.10/site-packages
         ```
     - 以下を実行
         ```bash
@@ -268,7 +278,7 @@
 - PYTHONPATHにpython3.1系のパスを通す
     - .bashrcに下記を追加
         ```bash
-        export PYTHONPATH=$PYTHONPATH:/home/hlab/venv/lib/python3.10/site-packages
+        export PYTHONPATH=$PYTHONPATH:/home/U-NAME/venv/lib/python3.10/site-packages
         ```
     - 以下を実行
         ```bash
