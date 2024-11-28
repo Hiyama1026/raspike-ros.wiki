@@ -50,7 +50,7 @@
     tigervncserver -kill :2; tigervncserver -geometry 800x600 -localhost no :2
     ```
 
-- RealVNCでホストからRaspberry Piに接続
+- ホストからRealVNCでRaspberry Piに接続
     - RealVNCの画面上部の検索欄に``<IPアドレス>::<port番号>``を入力
     - 注意：上記コマンドの場合はディスプレイ番号が2
         - 例) Raspberry PiのIPが192.168.11.100の場合：``192.168.11.100::2``を入力してEnter
