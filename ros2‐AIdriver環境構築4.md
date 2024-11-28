@@ -56,7 +56,7 @@
         - 例) Raspberry PiのIPが192.168.11.100の場合：``192.168.11.100::2``を入力してEnter
 
 - スクリーンセーバの無効化 (推奨)
-    - VNCでRaspberry PiのGUI(xfce4)を表示する
+    - ホストPCからVNCでRaspberry PiのGUI(xfce4)を表示する
     - Application FinderからSettingsを選択する
     - Settingsの中からScreensaver(Set your screensaver ...)を起動する
         - Enable ScreensaverとEnable Lock Screenをオフにする
