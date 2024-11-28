@@ -8,6 +8,7 @@
     sudo apt install openssh-server
     ```
 - VNCサーバのインストール
+    - view-onlyパスワードは n(不要)
     ```bash
     sudo apt install tigervnc-standalone-server
     vncpasswd   # パスワードの設定
