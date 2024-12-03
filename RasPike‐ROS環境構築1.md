@@ -1,7 +1,7 @@
 # Raspberry Pi用OSのインストールとROS 2のインストール
 - AまたはBのどちらかを実施する
-    - A: [Ubuntu22.04LTSを使用する場合]()
-    - B: [Raspberry Pi OSを使用する場合]()
+    - A: [Ubuntu22.04LTSを使用する場合](#ubuntu2204ltsを使用する場合)
+    - B: [Raspberry Pi OSを使用する場合](#raspberry-pi-osを使用する場合)
 
 ## A：Ubuntu22.04LTSを使用する場合
 1. Ubuntu22.04のイメージファイルを入手し，[RaspberryPI OS Imager](https://www.raspberrypi.com/software/)等を使用してSDカードに焼く
