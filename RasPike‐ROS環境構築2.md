@@ -1,7 +1,7 @@
 # Raspberry Pi上でmicro-ROSエージェントをビルド・実行
 - 方法1（推奨）または方法2のどちらかを実施する
 
-<Br>
+___
 
 ### エージェントのビルドと実行:方法1（動作確認済み）
 0. 参考
@@ -54,7 +54,8 @@
         source /opt/ros/humble/setup.bash
         sudo MicroXRCEAgent serial --dev /dev/ttyAMA1 -v 6
         ```
-    
+
+___
 
 ### エージェントのビルドと実行:方法2
 1. エージェントのビルド
