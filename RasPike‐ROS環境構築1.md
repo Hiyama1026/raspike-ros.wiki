@@ -30,7 +30,7 @@
         sudo reboot
         ```
 
-1. ROS 2のインストール
+1. ROS 2のインストール (2024/12/16修正)
     - [公式サイト](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)を参考にした手順
     - アップデート
         ```bash
