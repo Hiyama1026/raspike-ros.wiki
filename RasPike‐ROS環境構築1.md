@@ -3,6 +3,8 @@
     - A: [Ubuntu22.04LTSを使用する場合](https://github.com/Hiyama1026/raspike-ros/wiki/RasPike%E2%80%90ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%891#aubuntu2204lts%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)
     - B: [Raspberry Pi OSを使用する場合](https://github.com/Hiyama1026/raspike-ros/wiki/RasPike%E2%80%90ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%891#braspberry-pi-os%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)
 
+___
+
 ## A：Ubuntu22.04LTSを使用する場合
 1. Ubuntu22.04のイメージファイルを入手し，[RaspberryPI OS Imager](https://www.raspberrypi.com/software/)等を使用してSDカードに焼く
     - イメージ入手先例：下記サイトのPreinstalled desktop image
