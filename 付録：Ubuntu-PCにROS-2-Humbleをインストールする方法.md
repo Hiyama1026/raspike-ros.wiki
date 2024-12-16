@@ -1,6 +1,12 @@
 # Ubuntu PCにROS 2 Humbleをインストールする方法
 - [公式サイト](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)を参考にした手順
 
+1. aptのアップデート
+    ```
+    sudo apt update
+    sudo apt -y upgrade
+    ```
+
 1. ロケールを設定
     ```
     locale  # check for UTF-8
