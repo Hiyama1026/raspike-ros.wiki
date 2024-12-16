@@ -50,7 +50,7 @@
         locale  # verify settings
         ```
 
-    - ROS2 aptのインストール
+    - ROS 2パッケージのインストール
         ```
         sudo apt install software-properties-common
         sudo add-apt-repository universe
@@ -70,6 +70,7 @@
     - aptのアップデート
         ```
         sudo apt update
+        sudo apt upgrade
         ```
 
     - ツールのインストール
