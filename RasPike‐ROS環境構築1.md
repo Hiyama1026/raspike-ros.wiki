@@ -10,7 +10,7 @@
         - ダウンロード後，xzファイルを解凍して使用
 
 1. - ROS 2公式サイト，もしくは付録の「[Ubuntu PCにROS 2 Humbleをインストールする方法](https://github.com/Hiyama1026/raspike-ros/wiki/%E4%BB%98%E9%8C%B2%EF%BC%9AUbuntu-PC%E3%81%ABROS-2-Humble%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)」に従い，ROS 2 Humbleをインストール
-    - 公式サイト：https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
+        - 公式サイト：https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
 
 1. GPIOの接続を有効にする
     - これは下記ETロボコンの環境構築方法と同様に32番，33番ピンを使用する方法である
