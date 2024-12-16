@@ -31,6 +31,7 @@
         ```
 
 1. ROS 2のインストール
+    - [公式サイト](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)を参考にした手順
     - アップデート
         ```bash
         sudo apt update
