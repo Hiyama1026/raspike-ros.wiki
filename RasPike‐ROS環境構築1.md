@@ -37,40 +37,71 @@
         sudo apt -y upgrade 
         ```
 
-    - ROS 2パッケージをインストールする
-        ```bash
-        wget https://s3.ap-northeast-1.wasabisys.com/download-raw/dpkg/ros2-desktop/debian/bullseye/ros-humble-desktop-0.3.1_arm64.deb
-        sudo apt install -y ./ros-humble-desktop-0.3.1_arm64.deb
+    - ロケールを設定
+        ```
+        locale  # check for UTF-8
+
+        sudo apt update && sudo apt install locales
+        sudo locale-gen en_US en_US.UTF-8
+        sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+        export LANG=en_US.UTF-8
+
+        locale  # verify settings
+        ```
+
+    - ROS2 aptのインストール
+        ```
+        sudo apt install software-properties-common
+        sudo add-apt-repository universe
+        ```
+
+    - GPGキーの設定
+        ```
+        sudo apt update && sudo apt install curl -y
+        sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+        ```
+
+    - リポジトリをソースリストに追加
+        ```
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+        ```
+
+    - aptのアップデート
+        ```
+        sudo apt update
+        ```
+
+    - ツールのインストール
+        ```
+        sudo apt install ros-humble-desktop
+        ```
+        ```
+        sudo apt install ros-humble-ros-base
+        ```
+        ```
+        sudo apt install ros-dev-tools
+        ```
+
+    - セットアップの実行（起動時毎に必要なためbashの設定ファイルに記載しておくと良い）
+        ```
+        # Replace ".bash" with your shell if you're not using bash
+        # Possible values are: setup.bash, setup.sh, setup.zsh
         source /opt/ros/humble/setup.bash
         ```
 
-    - ビルドツールのインストール
-        ```bash
-        sudo pip install vcstool colcon-common-extensions
+    - テストの実行
         ```
+        ros2 run demo_nodes_cpp talker
+        ```
+        - 下記のように表示されれば成功
+            ```
+            [INFO] [1700732992.424835597] [talker]: Publishing: 'Hello World: 1'
+            [INFO] [1700732993.424739244] [talker]: Publishing: 'Hello World: 2'
+            [INFO] [1700732994.424762644] [talker]: Publishing: 'Hello World: 3'
+            [INFO] [1700732995.424767342] [talker]: Publishing: 'Hello World: 4'
+            ...
+            ```
 
-    - ROS環境の自動読み込み設定
-        ```bash
-        echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-        source ~/.bashrc
-        ```
-
-    - 動作確認
-        ```bash
-        ros2 launch demo_nodes_cpp talker_listener.launch.py
-        ```
-        - 下記のように出力されれば成功
-        ```
-        [INFO] [launch]: All log files can be found below /home/hiyama/.ros/log/2023-07-04-14-52-42-067659-raspi-1582
-        [INFO] [launch]: Default logging verbosity is set to INFO
-        [INFO] [talker-1]: process started with pid [1583]
-        [INFO] [listener-2]: process started with pid [1585]
-        [talker-1] [INFO] [1688449964.564641073] [talker]: Publishing: 'Hello World: 1'
-        [listener-2] [INFO] [1688449964.565626925] [listener]: I heard: [Hello World: 1]
-        [talker-1] [INFO] [1688449965.564647258] [talker]: Publishing: 'Hello World: 2'
-        [listener-2] [INFO] [1688449965.565234628] [listener]: I heard: [Hello World: 2]
-        ...
-        ```
     - ROS 2用のワークスペースを作成する
         ```bash
         mkdir ros2_ws
