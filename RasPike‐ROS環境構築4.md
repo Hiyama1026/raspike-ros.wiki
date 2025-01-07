@@ -23,6 +23,7 @@
     - Raspberry Piの場合は，エージェント用とは別にターミナルを立ち上げる
     ```bash
     cd ~/ros2_ws
+    colcon build
     . install/setup.bash
     ros2 run ros2_raspike_rt app_node   # ROS 2アプリの実行
     ```
